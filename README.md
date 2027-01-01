@@ -16,7 +16,7 @@ hides a bug. Most findings come with a quick-fix.
 ```yaml
 # pubspec.yaml
 dev_dependencies:
-  vibe_check: ^1.0.1
+  vibe_check: ^1.0.2
 ```
 
 **2. Include the Nylo preset.** It brings `flutter_lints` with it, so this can
@@ -69,7 +69,7 @@ from [`nylo.yaml`](lib/nylo.yaml) and edit it.
 include: package:vibe_check/nylo.yaml   # keep: flutter_lints + companion lints
 plugins:
   vibe_check:
-    version: ^1.0.1
+    version: ^1.0.2
     diagnostics:
       nonstandard_nylo_page: true
       unlocalized_string: true          # switched on

@@ -1,3 +1,9 @@
+## [1.0.2] - 2027-01-01
+
+### Changed
+
+- Updated the license year to 2027
+
 ## [1.0.1] - 2026-09-12
 
 Documentation only — no rule, quick-fix or preset behaviour changed.
